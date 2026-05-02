@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f6fa;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form-box {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+.password-box {
+  position: relative;
+}
+
+.toggle-btn {
+  position: absolute;
+  right: 5px;
+  top: 15px;
+  width: 60px;
+  padding: 5px;
+  font-size: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  background: blue;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+p {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+h3 {
+  text-align: center;
+  color: green;
+  margin-top: 15px;
+}
+
+.strength {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.weak {
+  color: red;
+}
+
+.medium {
+  color: orange;
+}
+
+.strong {
+  color: green;
+}
+.input-box {
+  position: relative;
+  width: 100%;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px;
+  padding-right: 45px;
+  margin-top: 10px;
+}
+
+.icon {
+  position: absolute;
+  right: 15px;
+  top: 22px;
+  cursor: pointer;
+  font-size: 20px;
+}
